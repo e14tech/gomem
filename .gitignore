@@ -1,0 +1,3 @@
+# Binary from `go build` / `go build -o gomem` in a clone of this repo.
+/gomem
+/gomem.exe
